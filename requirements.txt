@@ -1,8 +1,25 @@
-fastapi
-uvicorn
-torch
-torchaudio
-pandas
-soundfile
-TTS
-pydantic
+# EchoForge AI — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# For GPU support, install PyTorch with CUDA before running pip install:
+#   pip install torch==2.5.1+cu121 torchaudio==2.5.1+cu121 \
+#       --index-url https://download.pytorch.org/whl/cu121
+# CPU-only (slower inference):
+#   pip install torch==2.5.1 torchaudio==2.5.1
+
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+pydantic==2.11.1
+
+# PyTorch — install separately for CUDA (see comment above)
+torch>=2.2.0
+torchaudio>=2.2.0
+
+# Coqui TTS (XTTS v2 engine)
+TTS==0.22.0
+
+# Audio I/O
+soundfile==0.12.1
+
+# Utilities (used in notebooks/data exploration)
+pandas>=2.0.0

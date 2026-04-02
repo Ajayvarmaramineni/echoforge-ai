@@ -1,3 +1,4 @@
-xtts_model/model.pth filter=lfs diff=lfs merge=lfs -text
-xtts_model/speakers_xtts.pth filter=lfs diff=lfs merge=lfs -text
+# Git LFS tracking for binary voice assets
+# Run `git lfs install` once before cloning if you want LFS-tracked files.
+
 voices/*.wav filter=lfs diff=lfs merge=lfs -text

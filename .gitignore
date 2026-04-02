@@ -1,13 +1,22 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
 .env
 .ipynb_checkpoints/
+
+# Output audio files (generated at runtime)
 outputs/*
 !outputs/.gitkeep
+
+# macOS
 .DS_Store
+
+# Logs
 *.log
 
-# Large assets - use Git LFS or GitHub Releases instead
+# ── Large XTTS model binaries ─────────────────────────────────────────────────
+# These files are NOT tracked in Git (too large).
+# Download them manually from HuggingFace — see README Setup section.
 xtts_model/model.pth
 xtts_model/speakers_xtts.pth
-data/audio/
