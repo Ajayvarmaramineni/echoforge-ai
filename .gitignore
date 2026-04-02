@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+outputs/*
+!outputs/.gitkeep
+.DS_Store
+*.log
+
+# Large assets - use Git LFS or GitHub Releases instead
+xtts_model/model.pth
+xtts_model/speakers_xtts.pth
+data/audio/
